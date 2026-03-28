@@ -1,0 +1,29 @@
+# Target
+*.pyc
+__pycache__
+*.pyo
+.pytest_cache
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Rust
+/target
+/target.wasm
+*.rlib
+*.rmeta
+Cargo.lock
